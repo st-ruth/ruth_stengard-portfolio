@@ -2,6 +2,12 @@ body {
     color: var(--darkcolor);
 }
 
+@media (min-width: 768px) {
+    body.projects-page footer {
+        margin-top: auto;
+    }
+}
+
 
 .projects {
     display: flex;
