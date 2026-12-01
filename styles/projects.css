@@ -125,6 +125,10 @@ h2, h3 {
         width: 100%;
     }
 
+    .cta-wrap {
+        grid-column: 1 / -1;
+    }
+
     .project-card {
         aspect-ratio: 4/3;
         max-width: 40vw;
