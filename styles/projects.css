@@ -2,10 +2,16 @@ body {
     color: var(--darkcolor);
 }
 
-@media (min-width: 768px) {
-    body.projects-page footer {
-        margin-top: auto;
-    }
+body.projects-page {
+    min-height: 100vh;
+}
+
+body.projects-page main {
+    flex: 1 0 auto;
+}
+
+body.projects-page footer {
+    margin-top: auto;
 }
 
 
